@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeFi Yield Optimizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DeFi Yield Optimizer</h1>
+            <p>Maximize your returns while minimizing risk</p>
+        </header>
+        <main>
+            <section id="dashboard">
+                <h2>Portfolio Dashboard</h2>
+                <div class="portfolio-summary">
+                    <p>Total Value: <span id="total-value">$0.00</span></p>
+                    <p>Best Yield: <span id="best-yield">0.00%</span></p>
+                </div>
+                <div class="portfolio-charts">
+                    <canvas id="yieldChart"></canvas>
+                </div>
+            </section>
+            <section id="strategies">
+                <h2>Active Strategies</h2>
+                <div id="strategies-list">
+                    <!-- Strategies will be populated by JS -->
+                </div>
+            </section>
+            <section id="optimizer">
+                <h2>Optimizer</h2>
+                <form id="allocation-form">
+                    <label for="asset">Asset:</label>
+                    <select id="asset" required>
+                        <option value="">Select an asset</option>
+                        <option value="ETH">Ethereum (ETH)</option>
+                        <option value="USDC">USD Coin (USDC)</option>
+                        <option value="DAI">Dai (DAI)</option>
+                    </select>
+                    <label for="amount">Amount:</label>
+                    <input type="number" id="amount" step="0.01" required>
+                    <button type="submit">Optimize Allocation</button>
+                </form>
+            </section>
+        </main>
+        <footer>
+            <p>Powered by Smart Contract Monitoring</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
